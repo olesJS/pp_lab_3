@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ui.controller.TeamBattleCanvasController"
+            prefWidth="950" prefHeight="600">
+
+    <!-- Фон -->
+    <ImageView fx:id="arenaBackground" fitWidth="950" fitHeight="600" />
+
+    <!-- Індикатор раунду -->
+    <Label fx:id="roundLabel" layoutX="400" layoutY="5" text="Раунд 1" visible="false" style="-fx-font-size: 20px; -fx-font-weight: bold;" />
+
+    <!-- Команда A -->
+    <VBox layoutX="50" layoutY="100" spacing="10">
+        <Label text="Команда A" textFill="white" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        <VBox fx:id="teamABox" spacing="10"/>
+    </VBox>
+
+    <!-- Команда B -->
+    <VBox layoutX="800" layoutY="100" spacing="10">
+        <Label text="Команда B" textFill="white" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        <VBox fx:id="teamBBox" spacing="10"/>
+    </VBox>
+
+    <!-- Повідомлення -->
+    <Label fx:id="messageLabel" layoutX="350" layoutY="30" textFill="white" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <HBox layoutX="340" layoutY="500" spacing="40">
+        <Label fx:id="damageALabel" text="Урон команди A: 0" visible="false" textFill="red" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        <Label fx:id="damageBLabel" text="Урон команди B: 0" visible="false" textFill="blue" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+    </HBox>
+
+    <!-- Ефекти -->
+    <ImageView fx:id="attackEffect" fitWidth="50" fitHeight="50" visible="false"/>
+    <ImageView fx:id="healEffect" fitWidth="50" fitHeight="50" visible="false"/>
+    <ImageView fx:id="buffEffect" fitWidth="50" fitHeight="50" visible="false"/>
+
+    <Button text="Вийти" onAction="#handleBack"/>
+</AnchorPane>

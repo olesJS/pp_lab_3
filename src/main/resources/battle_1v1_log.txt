@@ -1,0 +1,14 @@
+Перебіг бою:
+Дата: 30-10-2025 23:17:38
+
+-- Бій 1 на 1 --
+Раунд 1
+Shturm-1 атакує Sniper-1 [120 HP]
+Sniper-1 атакує Shturm-1 [160 HP]
+Раунд 2
+Shturm-1 атакує Sniper-1 [80 HP]
+Sniper-1 атакує Shturm-1 [40 HP]
+Раунд 3
+Shturm-1 атакує Sniper-1 [40 HP]
+Sniper-1 атакує Shturm-1 [0 HP]
+Переможець: Sniper-1

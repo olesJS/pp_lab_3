@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ui.controller.BattleCanvasController"
+            prefWidth="800" prefHeight="500">
+
+    <!-- Фон арени -->
+    <ImageView fx:id="arenaBackground" fitWidth="800" fitHeight="500" />
+
+    <!-- Дроїд A -->
+    <VBox layoutX="50" layoutY="250" alignment="CENTER">
+        <ImageView fx:id="droidAImage" fitWidth="100" fitHeight="100"/>
+        <Label fx:id="droidALabel" text="Droid A" textFill="white" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+        <ProgressBar fx:id="hpBarA" prefWidth="100"/>
+    </VBox>
+
+    <!-- Дроїд B -->
+    <VBox layoutX="650" layoutY="250" alignment="CENTER">
+        <ImageView fx:id="droidBImage" fitWidth="100" fitHeight="100"/>
+        <Label fx:id="droidBLabel" text="Droid B" textFill="white" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+        <ProgressBar fx:id="hpBarB" prefWidth="100"/>
+    </VBox>
+
+    <!-- Ефект атаки -->
+    <ImageView fx:id="attackEffect" layoutX="375" layoutY="200" fitWidth="50" fitHeight="50" visible="false"/>
+
+    <ImageView fx:id="healEffect" fitWidth="50" fitHeight="50" visible="false"/>
+    <ImageView fx:id="buffEffect" fitWidth="50" fitHeight="50" visible="false"/>
+    <Label fx:id="messageLabel" layoutX="300" layoutY="30" textFill="white" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <Button text="Вийти" onAction="#handleBack"/>
+</AnchorPane>

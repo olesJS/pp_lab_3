@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ui.controller.BattleSetupController"
+      spacing="15" alignment="CENTER" prefWidth="600" prefHeight="600">
+
+    <Label text="Оберіть дроїдів для бою:" style="-fx-font-size: 16px;"/>
+
+    <HBox alignment="CENTER" spacing="5">
+        <ListView fx:id="availableDroidsList" prefHeight="150"/>
+    </HBox>
+
+    <HBox spacing="20" alignment="CENTER">
+        <VBox alignment="CENTER">
+            <Label text="Команда A:"/>
+            <ListView fx:id="teamAList" prefHeight="100" onMouseClicked="#handleRemoveFromTeamA"/>
+
+            <Button text="Додати до команди A" onAction="#handleAddToTeamA"/>
+        </VBox>
+
+        <VBox alignment="CENTER">
+            <Label text="Команда B:"/>
+            <ListView fx:id="teamBList" prefHeight="100" onMouseClicked="#handleRemoveFromTeamB"/>
+
+            <Button text="Додати до команди B" onAction="#handleAddToTeamB"/>
+        </VBox>
+    </HBox>
+
+    <Label text="Оберіть арену:"/>
+    <ComboBox fx:id="arenaCombo" prefWidth="200"/>
+
+    <Label fx:id="roundsLabel" text="Кількість раундів:"/>
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="roundsField" promptText="Наприклад: 5"/>
+    </HBox>
+
+    <Label text="Лог вибору:"/>
+    <TextArea fx:id="selectionLogArea" prefWidth="500" prefHeight="100" wrapText="true" editable="false"/>
+
+    <HBox spacing="20" alignment="CENTER">
+        <Button text="Назад" onAction="#handleBack"/>
+        <Button text="Почати бій" onAction="#handleStartBattle"/>
+    </HBox>
+</VBox>

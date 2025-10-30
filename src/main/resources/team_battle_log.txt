@@ -1,0 +1,26 @@
+Перебіг бою:
+Дата: 31-10-2025 00:13:42
+
+-- Командний бій: на вибуття --
+Раунд 1
+Раунд 2
+Sniper-1 атакує Tactic-1 [70 HP]
+Раунд 3
+Раунд 4
+Раунд 5
+Shturm-1 атакує Medic-1 [130 HP]
+Sniper-1 атакує Shturm-1 [100 HP]
+Раунд 6
+Shturm-1 атакує Medic-1 [60 HP]
+Sniper-1 атакує Tactic-1 [10 HP]
+Раунд 7
+Shturm-1 атакує Sniper-1 [90 HP]
+Раунд 8
+Shturm-1 атакує Sniper-1 [20 HP]
+Sniper-1 атакує Tactic-1 [0 HP]
+Раунд 9
+Shturm-1 атакує Sniper-1 [0 HP]
+Medic-1 атакує Shturm-1 [85 HP]
+Раунд 10
+Shturm-1 атакує Medic-1 [0 HP]
+Перемогла Команда A

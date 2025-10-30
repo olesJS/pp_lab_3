@@ -1,0 +1,163 @@
+Перебіг бою:
+Дата: 28-10-2025 13:56:35
+
+-- Командний бій: на вибуття --
+Раунд 1
+Shturm-1 атакує Tank-1 [265 HP]
+Tank-1 атакує Shturm-1 [215 HP]
+Статус команд:
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [240 HP]
+  A: Shturm-1 [240 HP]
+  B: Sniper-1 [180 HP]
+  B: Tank-1 [265 HP]
+  B: Tactic-1 [150 HP]
+Раунд 2
+Shturm-1 атакує Tank-1 [230 HP]
+Tank-1 атакує Shturm-1 [215 HP]
+Статус команд:
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [240 HP]
+  B: Sniper-1 [180 HP]
+  B: Tank-1 [230 HP]
+  B: Tactic-1 [150 HP]
+Раунд 3
+Shturm-1 атакує Sniper-1 [130 HP]
+Статус команд:
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [240 HP]
+  B: Sniper-1 [130 HP]
+  B: Tank-1 [230 HP]
+  B: Tactic-1 [150 HP]
+Раунд 4
+Shturm-1 атакує Sniper-1 [80 HP]
+Sniper-1 атакує Shturm-1 [180 HP]
+Статус команд:
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [180 HP]
+  B: Sniper-1 [80 HP]
+  B: Tank-1 [230 HP]
+  B: Tactic-1 [150 HP]
+Раунд 5
+Shturm-1 атакує Tank-1 [195 HP]
+Tank-1 атакує Shturm-1 [190 HP]
+Статус команд:
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [190 HP]
+  A: Shturm-1 [180 HP]
+  B: Sniper-1 [80 HP]
+  B: Tank-1 [195 HP]
+  B: Tactic-1 [150 HP]
+Раунд 6
+Shturm-1 атакує Tactic-1 [100 HP]
+Sniper-1 атакує Shturm-1 [60 HP]
+Статус команд:
+  A: Shturm-1 [215 HP]
+  A: Shturm-1 [190 HP]
+  A: Shturm-1 [60 HP]
+  B: Sniper-1 [80 HP]
+  B: Tank-1 [195 HP]
+  B: Tactic-1 [100 HP]
+Раунд 7
+Shturm-1 атакує Tactic-1 [50 HP]
+Tank-1 атакує Shturm-1 [190 HP]
+Статус команд:
+  A: Shturm-1 [190 HP]
+  A: Shturm-1 [190 HP]
+  A: Shturm-1 [60 HP]
+  B: Sniper-1 [80 HP]
+  B: Tank-1 [195 HP]
+  B: Tactic-1 [50 HP]
+Раунд 8
+Shturm-1 атакує Sniper-1 [30 HP]
+Sniper-1 атакує Shturm-1 [130 HP]
+Статус команд:
+  A: Shturm-1 [130 HP]
+  A: Shturm-1 [190 HP]
+  A: Shturm-1 [60 HP]
+  B: Sniper-1 [30 HP]
+  B: Tank-1 [195 HP]
+  B: Tactic-1 [50 HP]
+Раунд 9
+Shturm-1 атакує Tank-1 [160 HP]
+Sniper-1 атакує Shturm-1 [70 HP]
+Статус команд:
+  A: Shturm-1 [130 HP]
+  A: Shturm-1 [70 HP]
+  A: Shturm-1 [60 HP]
+  B: Sniper-1 [30 HP]
+  B: Tank-1 [160 HP]
+  B: Tactic-1 [50 HP]
+Раунд 10
+Shturm-1 атакує Tactic-1 [0 HP]
+Sniper-1 атакує Shturm-1 [0 HP]
+Статус команд:
+  A: Shturm-1 [130 HP]
+  A: Shturm-1 [0 HP]
+  A: Shturm-1 [60 HP]
+  B: Sniper-1 [30 HP]
+  B: Tank-1 [160 HP]
+  B: Tactic-1 [0 HP]
+Раунд 11
+Shturm-1 атакує Tank-1 [125 HP]
+Sniper-1 атакує Shturm-1 [0 HP]
+Статус команд:
+  A: Shturm-1 [130 HP]
+  A: Shturm-1 [0 HP]
+  A: Shturm-1 [0 HP]
+  B: Sniper-1 [30 HP]
+  B: Tank-1 [125 HP]
+  B: Tactic-1 [0 HP]
+Раунд 12
+Shturm-1 атакує Tank-1 [90 HP]
+Tank-1 атакує Shturm-1 [105 HP]
+Статус команд:
+  A: Shturm-1 [105 HP]
+  A: Shturm-1 [0 HP]
+  A: Shturm-1 [0 HP]
+  B: Sniper-1 [30 HP]
+  B: Tank-1 [90 HP]
+  B: Tactic-1 [0 HP]
+Раунд 13
+Shturm-1 атакує Sniper-1 [0 HP]
+Tank-1 атакує Shturm-1 [80 HP]
+Статус команд:
+  A: Shturm-1 [80 HP]
+  A: Shturm-1 [0 HP]
+  A: Shturm-1 [0 HP]
+  B: Sniper-1 [0 HP]
+  B: Tank-1 [90 HP]
+  B: Tactic-1 [0 HP]
+Раунд 14
+Shturm-1 атакує Tank-1 [55 HP]
+Tank-1 атакує Shturm-1 [55 HP]
+Статус команд:
+  A: Shturm-1 [55 HP]
+  A: Shturm-1 [0 HP]
+  A: Shturm-1 [0 HP]
+  B: Sniper-1 [0 HP]
+  B: Tank-1 [55 HP]
+  B: Tactic-1 [0 HP]
+Раунд 15
+Shturm-1 атакує Tank-1 [20 HP]
+Tank-1 атакує Shturm-1 [30 HP]
+Статус команд:
+  A: Shturm-1 [30 HP]
+  A: Shturm-1 [0 HP]
+  A: Shturm-1 [0 HP]
+  B: Sniper-1 [0 HP]
+  B: Tank-1 [20 HP]
+  B: Tactic-1 [0 HP]
+Раунд 16
+Shturm-1 атакує Tank-1 [0 HP]
+Статус команд:
+  A: Shturm-1 [30 HP]
+  A: Shturm-1 [0 HP]
+  A: Shturm-1 [0 HP]
+  B: Sniper-1 [0 HP]
+  B: Tank-1 [0 HP]
+  B: Tactic-1 [0 HP]
+Перемогла Команда A

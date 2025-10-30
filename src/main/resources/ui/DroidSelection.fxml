@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ui.controller.DroidSelectionController"
+      spacing="15" alignment="CENTER" prefWidth="500" prefHeight="400">
+
+    <HBox spacing="20" alignment="CENTER">
+        <VBox>
+            <Label text="Оберіть тип дроїда:"/>
+            <ComboBox fx:id="droidTypeCombo"/>
+        </VBox>
+
+        <Button text="Cтворити" onAction="#handleAddDroid"/>
+    </HBox>
+
+    <Label text="Існуючі дроїди:"/>
+    <ListView fx:id="selectedDroidsList" prefHeight="150"/>
+
+    <Button text="Видалити дроїда" onAction="#handleDeleteDroid"/>
+
+    <HBox spacing="20" alignment="CENTER">
+        <Button text="Назад" onAction="#handleBack"/>
+        <Button text="Перейти до бою" onAction="#handleStartBattle"/>
+    </HBox>
+</VBox>
